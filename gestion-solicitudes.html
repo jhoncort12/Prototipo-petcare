@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PetCare - Gestión de solicitudes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <a class="logo" href="dashboard.html"><img src="img/logo.png" alt=""><span class="logo-text">Pet<b>Care</b></span></a>
+  <a class="item" href="dashboard.html">🏠 Inicio</a>
+  <a class="item on" href="gestion-solicitudes.html">📋 Solicitudes</a>
+  <a class="item" href="gestion-servicios.html">🛠️ Mis servicios</a>
+  <a class="item" href="#">👤 Mi perfil</a>
+  <div class="sp"></div>
+  <a class="item out" href="login-proveedor.html">↩ Cerrar sesión</a>
+</aside>
+<main class="main">
+<section><h1>Gestión de solicitudes</h1><p class="lead">Consulta y administra las solicitudes de tus clientes.</p></section>
+<section><div class="chips"><span class="chip on">Todas</span><span class="chip">Pendientes</span><span class="chip">Aceptadas</span><span class="chip">Rechazadas</span><span class="chip">Completadas</span></div></section>
+<section class="table">
+      <div class="tr head c-gest"><div>Cliente</div><div>Mascota</div><div>Servicio</div><div>Fecha y hora</div><div>Estado</div><div style="text-align:right">Acciones</div></div>
+      <div class="tr c-gest"><div>Laura Gómez</div><div>Luna</div><div>Consulta general</div><div>15/11/2026, 10:00 a. m.</div><span class="st st-pend">Pendiente</span><div class="acts"><a class="btn btn-sm" href="#">Ver detalles</a><a class="btn btn-sm btn-primary" href="#">Aceptar</a><a class="btn btn-sm btn-danger" href="#">Rechazar</a></div></div>
+      <div class="tr c-gest"><div>Carlos Ruiz</div><div>Rocky</div><div>Vacunación</div><div>16/11/2026, 9:00 a. m.</div><span class="st st-pend">Pendiente</span><div class="acts"><a class="btn btn-sm" href="#">Ver detalles</a><a class="btn btn-sm btn-primary" href="#">Aceptar</a><a class="btn btn-sm btn-danger" href="#">Rechazar</a></div></div>
+      <div class="tr c-gest"><div>Ana Torres</div><div>Milo</div><div>Desparasitación</div><div>14/11/2026, 4:00 p. m.</div><span class="st st-acep">Aceptada</span><div class="acts"><a class="btn btn-sm" href="#">Ver detalles</a><a class="btn btn-sm btn-primary" href="#">Marcar completada</a></div></div>
+      <div class="tr c-gest"><div>Diego Vargas</div><div>Nala</div><div>Consulta general</div><div>13/11/2026, 8:00 a. m.</div><span class="st st-rech">Rechazada</span><div class="acts"><a class="btn btn-sm" href="#">Ver detalles</a></div></div>
+      <div class="tr c-gest"><div>Sofía Díaz</div><div>Toby</div><div>Vacunación</div><div>10/11/2026, 11:00 a. m.</div><span class="st st-comp">Completada</span><div class="acts"><a class="btn btn-sm" href="#">Ver detalles</a></div></div>
+</section></main></div>
+</body>
+</html>

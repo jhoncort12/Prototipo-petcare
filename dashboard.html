@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PetCare - Panel del proveedor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <a class="logo" href="dashboard.html"><img src="img/logo.png" alt=""><span class="logo-text">Pet<b>Care</b></span></a>
+  <a class="item on" href="dashboard.html">🏠 Inicio</a>
+  <a class="item" href="gestion-solicitudes.html">📋 Solicitudes</a>
+  <a class="item" href="gestion-servicios.html">🛠️ Mis servicios</a>
+  <a class="item" href="#">👤 Mi perfil</a>
+  <div class="sp"></div>
+  <a class="item out" href="login-proveedor.html">↩ Cerrar sesión</a>
+</aside>
+<main class="main">
+<section><h1>¡Bienvenido, Clínica Patitas!</h1><p class="lead">Administra tus servicios y solicitudes desde aquí.</p></section>
+<section class="stats">
+  <div class="stat s-pend"><b>4</b><span>Solicitudes pendientes</span></div>
+  <div class="stat s-acep"><b>7</b><span>Solicitudes aceptadas</span></div>
+  <div class="stat s-comp"><b>23</b><span>Solicitudes completadas</span></div>
+</section>
+<section>
+  <div class="sec-head"><h2>Solicitudes recientes</h2><a class="btn" href="gestion-solicitudes.html">Ver solicitudes</a></div>
+  <div class="table">
+      <div class="tr head c-dash"><div>Mascota</div><div>Servicio</div><div>Fecha solicitada</div><div>Estado</div></div>
+      <div class="tr c-dash"><div>Luna</div><div>Consulta general</div><div>15/11/2026, 10:00 a. m.</div><span class="st st-pend">Pendiente</span></div>
+      <div class="tr c-dash"><div>Rocky</div><div>Vacunación</div><div>16/11/2026, 9:00 a. m.</div><span class="st st-pend">Pendiente</span></div>
+      <div class="tr c-dash"><div>Milo</div><div>Desparasitación</div><div>14/11/2026, 4:00 p. m.</div><span class="st st-acep">Aceptada</span></div>
+      <div class="tr c-dash"><div>Nala</div><div>Consulta general</div><div>10/11/2026, 11:00 a. m.</div><span class="st st-comp">Completada</span></div>
+  </div>
+</section>
+<section class="quick">
+  <a class="q" href="gestion-solicitudes.html">📋 Gestionar solicitudes</a>
+  <a class="q" href="gestion-servicios.html">🛠️ Administrar servicios</a>
+  <a class="q" href="#">✏️ Editar perfil</a>
+</section>
+</main></div>
+</body>
+</html>

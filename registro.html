@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PetCare - Crea tu cuenta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="reg">
+  <header class="site"><a class="logo" href="index.html"><img src="img/logo.png" alt=""><span class="logo-text">Pet<b>Care</b></span></a></header>
+  <div class="stage2">
+    <form class="auth-card" action="home.html">
+      <div><h1>Crea tu cuenta</h1><p class="lead">Elige cómo vas a usar PetCare.</p></div>
+      <div>
+        <p style="font-weight:500;margin-bottom:12px">Tipo de cuenta</p>
+        <div class="types">
+          <label class="type"><span class="name"><input type="radio" name="tipo" checked> Dueño de mascota</span><p>Quiero encontrar y solicitar servicios para mis mascotas.</p></label>
+          <a class="type" href="registro-proveedor.html"><span class="name"><input type="radio" name="tipo"> Proveedor</span><p>Quiero ofrecer mis servicios en PetCare.</p><small>Después completarás el perfil de tu negocio.</small></a>
+        </div>
+      </div>
+      <div class="field"><label for="nombre">Nombre completo</label><input id="nombre" type="text" placeholder="Escribe tu nombre completo"></div>
+      <div class="field"><label for="correo">Correo electrónico</label><input id="correo" type="email" placeholder="correo@ejemplo.com"></div>
+      <div class="row2">
+        <div class="field"><label for="clave">Contraseña</label><input id="clave" type="password" placeholder="••••••••"></div>
+        <div class="field"><label for="clave2">Confirmar contraseña</label><input id="clave2" type="password" placeholder="••••••••"></div>
+      </div>
+      <button class="btn btn-primary btn-lg" type="submit">Crear cuenta</button>
+      <p class="auth-foot">¿Ya tienes una cuenta? <a href="index.html">Inicia sesión</a></p>
+    </form>
+  </div>
+</div>
+</body>
+</html>
