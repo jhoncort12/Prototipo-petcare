@@ -7,39 +7,31 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/app.css">
+<script src="js/storage.js" defer></script>
+<script src="js/ui.js" defer></script>
+<script src="js/auth.js" defer></script>
+<script src="js/pages/resultados.js" defer></script>
 </head>
-<body>
+<body data-requiere="dueno">
 <header class="site">
   <a class="logo" href="home.html"><img src="img/logo.png" alt=""><span class="logo-text">Pet<b>Care</b></span></a>
   <nav class="site"><a class="on" href="home.html">Inicio</a><a href="mis-solicitudes.html">Reservas</a><a href="mis-mascotas.html">Mis mascotas</a><a href="#">Perfil</a></nav>
 </header>
 <section class="band">
-  <h1 style="margin-bottom:24px">Resultados para veterinaria</h1>
-  <form class="searchbar" action="resultados.html"><input type="search" value="veterinaria"><button class="btn btn-primary" type="submit">Buscar</button></form>
+  <h1 id="titulo" style="margin-bottom:24px">Resultados</h1>
+  <form class="searchbar" id="form-busqueda"><input type="search" name="q" placeholder="¿Qué servicio necesitas?"><button class="btn btn-primary" type="submit">Buscar</button></form>
 </section>
 <div class="layout">
   <aside class="box">
     <h2>Filtros</h2>
-    <div><h3>Categoría</h3>
-      <label class="opt"><input type="radio" name="cat" checked> Veterinaria</label>
-      <label class="opt"><input type="radio" name="cat"> Peluquería</label>
-      <label class="opt"><input type="radio" name="cat"> Paseos</label>
-      <label class="opt"><input type="radio" name="cat"> Guardería</label>
-      <label class="opt"><input type="radio" name="cat"> Cuidado temporal</label>
-    </div>
-    <div><h3>Ubicación</h3><select><option>Todas las zonas</option><option>Zona norte</option><option>Zona centro</option><option>Zona sur</option><option>Zona occidente</option></select></div>
-    <a class="btn" href="resultados.html">Limpiar filtros</a>
+    <div><h3>Categoría</h3><div id="filtro-categorias"></div></div>
+    <div><h3>Ubicación</h3><select id="filtro-zona"></select></div>
+    <button class="btn" id="limpiar" type="button">Limpiar filtros</button>
   </aside>
   <main class="results">
-    <p class="count">6 proveedores encontrados</p>
-    <div class="grid g3">
-    <div class="card"><img src="img/foto-proveedor.svg" alt=""><div class="body"><span class="tag">Veterinaria</span><h3>Clínica Patitas</h3><p>Consulta general, vacunación y control preventivo para perros y gatos.</p><span class="zone">📍 Zona norte</span><a class="btn btn-primary" href="perfil-proveedor.html">Ver perfil</a></div></div>
-    <div class="card"><img src="img/foto-proveedor.svg" alt=""><div class="body"><span class="tag">Veterinaria</span><h3>Veterinaria Huellitas</h3><p>Atención ambulatoria, desparasitación y exámenes de rutina.</p><span class="zone">📍 Zona centro</span><a class="btn btn-primary" href="perfil-proveedor.html">Ver perfil</a></div></div>
-    <div class="card"><img src="img/foto-proveedor.svg" alt=""><div class="body"><span class="tag">Veterinaria</span><h3>Centro Animal Vida</h3><p>Medicina general y atención de urgencias menores para mascotas.</p><span class="zone">📍 Zona sur</span><a class="btn btn-primary" href="perfil-proveedor.html">Ver perfil</a></div></div>
-    <div class="card"><img src="img/foto-proveedor.svg" alt=""><div class="body"><span class="tag">Veterinaria</span><h3>Clínica Amigo Fiel</h3><p>Controles de salud, vacunas y orientación sobre cuidados en casa.</p><span class="zone">📍 Zona occidente</span><a class="btn btn-primary" href="perfil-proveedor.html">Ver perfil</a></div></div>
-    <div class="card"><img src="img/foto-proveedor.svg" alt=""><div class="body"><span class="tag">Veterinaria</span><h3>Veterinaria El Refugio</h3><p>Atención para mascotas pequeñas y medianas, con consulta a domicilio.</p><span class="zone">📍 Zona norte</span><a class="btn btn-primary" href="perfil-proveedor.html">Ver perfil</a></div></div>
-    <div class="card"><img src="img/foto-proveedor.svg" alt=""><div class="body"><span class="tag">Veterinaria</span><h3>Salud Animal Plus</h3><p>Chequeos periódicos, vacunación y seguimiento de tratamientos.</p><span class="zone">📍 Zona centro</span><a class="btn btn-primary" href="perfil-proveedor.html">Ver perfil</a></div></div>
-    </div>
+    <p class="count" id="conteo"></p>
+    <div id="listado"></div>
   </main>
 </div>
 </body>
